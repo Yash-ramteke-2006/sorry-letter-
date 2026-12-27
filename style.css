@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+:root{--ink:#53233f;--berry:#a72d68;--hot:#ef529a;--pink:#f8b8d5;--cream:#fff4f8;--line:#793754;--shadow:#c56793}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;background:#f8c4db;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 35%,#ffe5f0 0%,transparent 62%),linear-gradient(135deg,#f8b4d2,#fbd5e6 55%,#ee9fc5)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;opacity:.25;background-image:radial-gradient(#a94a79 1px,transparent 1px);background-size:18px 18px;pointer-events:none}
+a,button{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:3px solid #78204e;outline-offset:5px}
+.shell{max-width:1120px;margin:auto;padding:25px 32px 20px}
+.topbar,.foot,.eyebrow,.step,.pixel-label,.btn,.stamp,.meme figcaption,.counter{font-family:"Space Mono",Consolas,monospace}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:25px;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:9px}
+.brand-icon{width:29px;height:29px;display:grid;place-items:center;background:var(--ink);color:#ffbada;border:2px solid var(--ink);font-size:19px;box-shadow:2px 2px var(--shadow)}
+.status{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:#ffe4ef;padding:8px 11px}
+.dot{width:8px;height:8px;background:var(--hot);box-shadow:0 0 0 2px #ffc6df;animation:blink 1.5s infinite}
+.window{position:relative;border:2px solid var(--line);background:var(--cream);box-shadow:7px 7px 0 var(--shadow),9px 9px 0 var(--line);overflow:hidden}
+.bar{height:37px;border-bottom:2px solid var(--line);background:#f5a8cb;display:flex;align-items:center;justify-content:space-between;padding:0 13px}
+.lights{display:flex;gap:5px}.lights i{width:10px;height:10px;border:1.5px solid var(--line);background:#ffe4ef}
+.lights i:first-child{background:#ed5699}.lights i:nth-child(2){background:#f788b6}
+.bar .pixel-label{font-size:10px;letter-spacing:1.4px;font-weight:700}
+.hero{min-height:min(620px,calc(100vh - 160px));position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:38px 20px 45px;background:radial-gradient(ellipse at center,#fff6fa 20%,#ffe2ef 100%)}
+.hero-content{position:relative;z-index:2;display:flex;align-items:center;flex-direction:column}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;color:var(--berry);text-transform:uppercase}
+h1,h2,p,figure{margin:0}
+.pixel-title{line-height:1;display:block;color:var(--berry);filter:drop-shadow(4px 5px 0 #e87fae);overflow:visible}
+.hero h1{margin:16px 0 0;width:min(440px,83vw);animation:pop .75s cubic-bezier(.2,.8,.2,1) both}
+.pixel-title svg{width:100%;display:block;shape-rendering:crispEdges}
+.mail-art{width:220px;height:155px;margin:8px 0 2px;animation:float 3s ease-in-out infinite;filter:drop-shadow(4px 5px 0 #e7a1bf)}
+.subtitle{font-size:16px;font-weight:600;color:#75415d;margin:12px 0 20px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:12px;border:2px solid var(--line);background:var(--hot);color:#45182f;box-shadow:4px 4px 0 var(--line);padding:13px 25px;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{background:#ff81b8;transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--line)}
+.btn.secondary{background:#ffe0ed}.btn.secondary:hover{background:#ffc8e0}
+.floaty{position:absolute;pointer-events:none;animation:drift 4s ease-in-out infinite;opacity:.9}
+.floaty svg{display:block;width:100%;height:100%;shape-rendering:crispEdges}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:21px;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.steps{display:flex;gap:6px}.steps span{width:24px;height:7px;border:1px solid var(--line);background:#fbd4e5}.steps .active{background:var(--berry)}
+.letter{padding:34px clamp(18px,5vw,64px) 42px;background:linear-gradient(#fff2f8,#ffe6f1)}
+.letter-head{text-align:center;margin-bottom:30px}
+.letter-head h1{width:min(580px,90%);margin:14px auto 12px}
+.letter-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.note{border:1.5px solid var(--line);background:#fff7fa;box-shadow:3px 3px 0 #e6a0bf;padding:18px;display:flex;gap:14px;align-items:center;min-width:0}
+.note-text{flex:1;min-width:0}
+.note h2{font-family:"Space Mono",Consolas,monospace;font-size:11px;color:var(--berry);letter-spacing:1px;margin-bottom:9px}
+.note p{font-size:14px;line-height:1.55;font-weight:500}
+.note p span{display:block}
+.meme{width:104px;flex-shrink:0;background:#ffd1e5;border:1.5px solid var(--line);transform:rotate(3deg);padding:5px 5px 6px;text-align:center}
+.note:nth-child(even) .meme{transform:rotate(-3deg);background:#f8bbd8}
+.meme svg{width:100%;height:auto;display:block;shape-rendering:crispEdges}
+.meme figcaption{font-size:8px;line-height:1.3;font-weight:700;margin-top:5px}
+.letter-action{text-align:center;margin-top:32px}
+.back{color:var(--ink);font:700 11px "Space Mono",Consolas,monospace;text-decoration:underline;text-underline-offset:3px}
+.final-art{width:min(330px,75vw);height:auto;image-rendering:pixelated;animation:pony-bob 2.8s ease-in-out infinite;margin:8px 0}
+.final-title{font-size:clamp(26px,5vw,44px);letter-spacing:-2px;line-height:1.1;margin:10px 0 18px}
+.choices{display:flex;gap:16px;align-items:center;justify-content:center;min-height:52px}
+.choices .btn{min-width:88px}
+#yes{transition:transform .25s,background .2s;position:relative;z-index:4;transform-origin:center}
+#yes:hover{background:#ff82b8}
+#yes.full{position:fixed;inset:0;z-index:100;width:100vw;height:100dvh;transform:none!important;border:0;box-shadow:none;font-size:clamp(70px,22vw,340px);background:#f660a4}
+.love-message{font:700 13px "Space Mono",Consolas,monospace;min-height:22px;margin-top:17px;color:var(--berry)}
+.hearts-burst{position:fixed;pointer-events:none;z-index:110;font-size:28px;animation:burst 1.5s ease-out forwards}
+@keyframes float{50%{transform:translateY(-9px) rotate(-3deg)}}
+@keyframes drift{50%{transform:translateY(-12px) rotate(9deg)}}
+@keyframes blink{50%{opacity:.45}}
+@keyframes pop{from{transform:scale(.75);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes pony-bob{50%{transform:translateY(-8px) rotate(2deg)}}
+@keyframes burst{to{transform:translate(var(--dx),-70vh) rotate(180deg);opacity:0}}
+@media(max-width:800px){.letter-grid{grid-template-columns:1fr}.note{justify-content:space-between}.meme{width:100px}}
+@media(max-width:520px){.shell{padding:15px 14px 18px}.topbar{font-size:9px;letter-spacing:.5px;margin-bottom:16px}.status{padding:6px}.brand-icon{width:23px;height:23px;font-size:15px}.hero{min-height:72vh}.foot{font-size:9px}.note{padding:12px;gap:9px}.meme{width:76px}.note p{font-size:13px}.floaty{opacity:.55}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
